@@ -1,9 +1,7 @@
 # Olá! Eu sou a Gabriele 👋
 
 🎓 Estudante de **Engenharia de Software**  
-💻 **Software Engineering Student | Python | Exploring Backend Development, APIs & AI Automation**
-
-Building practical projects, learning new technologies, and turning ideas into solutions.
+💻 **Estudante de Engenharia de Software | Python | Explorando desenvolvimento Backend, APIs e automação com IA**
 
 ## Sobre mim
 
