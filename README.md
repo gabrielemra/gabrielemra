@@ -1,7 +1,7 @@
-# Olá! Eu sou a Gabriele 👋
+# Oie! Eu sou a Gabi 👋
 
-🎓 Estudante de **Engenharia de Software**  
-💻 **Estudante de Engenharia de Software | Python | Explorando desenvolvimento Backend, APIs e automação com IA**
+🎓 **Estudante de Engenharia de Software**
+💻 **Praticando Python | Explorando Backend, APIs, Inteligência Artificial e automação**  
 
 ## Sobre mim
 
